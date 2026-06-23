@@ -1,0 +1,436 @@
+/* ==========================
+   RESET
+========================== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f7f2;
+  color: #222;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+input,
+select,
+button {
+  width: 100%;
+}
+
+/* ==========================
+   GLOBAL
+========================== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ==========================
+   HEADER
+========================== */
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #ececec;
+}
+
+.navbar {
+  height: 78px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 800;
+  color: #f3b02e;
+}
+
+.logo span {
+  color: #f28c28;
+}
+
+/* ==========================
+   PAGE
+========================== */
+.register-page {
+  min-height: calc(100vh - 78px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+/* ==========================
+   CARD
+========================== */
+.register-card {
+  width: 100%;
+  max-width: 580px;
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  padding: 42px 34px;
+}
+
+/* ==========================
+   HEADER TEXT
+========================== */
+.register-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.register-header h1 {
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.register-header p {
+  font-size: 16px;
+  color: #777;
+}
+
+/* ==========================
+   FORM
+========================== */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.form-group label span {
+  color: #ff5a2c;
+}
+
+.form-group input,
+.form-group select {
+  height: 58px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 0 16px;
+  font-size: 16px;
+  background: #fff;
+}
+
+/* ==========================
+   PHONE
+========================== */
+.phone-group {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 14px;
+}
+
+.country-code {
+  height: 58px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 10px;
+}
+
+.flag {
+  width: 34px;
+  height: 24px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to bottom,
+    #e70011 0%,
+    #e70011 50%,
+    #ffffff 50%,
+    #ffffff 100%
+  );
+  border: 1px solid #ddd;
+}
+
+.country-code span {
+  font-size: 18px;
+  color: #444;
+}
+
+.arrow {
+  margin-left: auto;
+  color: #888;
+}
+
+/* ==========================
+   PASSWORD
+========================== */
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  padding-right: 50px;
+}
+
+.eye {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ==========================
+   FORGOT
+========================== */
+.forgot {
+  text-align: right;
+  margin-top: -8px;
+}
+
+.forgot a {
+  font-size: 16px;
+  color: #666;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+.btn-primary {
+  height: 56px;
+  background: #39c93f;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #2fb836;
+}
+
+.btn-secondary {
+  height: 56px;
+  background: #d9ecd2;
+  color: #39c93f;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* ==========================
+   DIVIDER
+========================== */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #dddddd;
+}
+
+.divider p {
+  color: #666;
+  font-size: 18px;
+}
+
+/* ==========================
+   GOOGLE BTN
+========================== */
+.google-btn {
+  height: 56px;
+  border: 1px solid #dddddd;
+  background: #fff;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.google-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.google-icon {
+  font-size: 26px;
+  font-weight: 800;
+  color: #4285f4;
+}
+
+/* ==========================
+   MOBILE ONLY FIELD
+========================== */
+.mobile-only {
+  display: none;
+}
+
+/* ==========================
+   TABLET
+========================== */
+@media (max-width: 992px) {
+  .register-header h1 {
+    font-size: 44px;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+@media (max-width: 768px) {
+  .navbar {
+    height: 74px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .register-page {
+    align-items: flex-start;
+    padding: 28px 16px;
+  }
+
+  .register-card {
+    padding: 26px 20px;
+    border-radius: 4px;
+  }
+
+  .register-header {
+    margin-bottom: 24px;
+  }
+
+  .register-header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+  }
+
+  .register-header p {
+    font-size: 15px;
+  }
+
+  .register-form {
+    gap: 18px;
+  }
+
+  .form-group label {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .form-group input,
+  .form-group select {
+    height: 50px;
+    font-size: 15px;
+  }
+
+  .phone-group {
+    grid-template-columns: 124px 1fr;
+    gap: 10px;
+  }
+
+  .country-code {
+    height: 50px;
+  }
+
+  .country-code span {
+    font-size: 16px;
+  }
+
+  .flag {
+    width: 28px;
+    height: 20px;
+  }
+
+  .eye {
+    font-size: 20px;
+  }
+
+  .forgot a {
+    font-size: 15px;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .google-btn {
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .divider p {
+    font-size: 16px;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+@media (max-width: 480px) {
+  .register-header h1 {
+    font-size: 28px;
+  }
+
+  .register-card {
+    padding: 22px 18px;
+  }
+
+  .phone-group {
+    grid-template-columns: 110px 1fr;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    font-size: 17px;
+  }
+
+  .google-btn {
+    font-size: 16px;
+  }
+}
